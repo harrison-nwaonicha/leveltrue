@@ -1,15 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Leveltrue logo">
-  <defs>
-    <linearGradient id="lt-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0C2242"/>
-      <stop offset="1" stop-color="#040B16"/>
-    </linearGradient>
-    <linearGradient id="lt-line" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#2E7CF6"/>
-      <stop offset="1" stop-color="#57A6FF"/>
-    </linearGradient>
-  </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#lt-bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#244C68"/>
   <!-- Level line rising into a tick: checked, and true -->
-  <path d="M16 22 L30 46 L37 33 L49 13" fill="none" stroke="url(#lt-line)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 22 L30 46 L37 33 L49 13" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

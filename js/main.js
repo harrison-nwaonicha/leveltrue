@@ -1,23 +1,11 @@
 /* Leveltrue — site behaviour
-   1. Sticky header shadow on scroll
-   2. Mobile navigation toggle
-   3. Scroll-reveal animations (IntersectionObserver, reduced-motion safe)
-   4. Enquiry form — opens the visitor's email app with the enquiry
-      pre-written to Leveltrue. No data is stored or sent anywhere else. */
+   1. Mobile navigation toggle
+   2. Enquiry form — opens the visitor's email app with the enquiry
+      pre-written to Leveltrue. No data is stored or sent anywhere else.
+   3. Footer year */
 (function () {
   "use strict";
 
-  /* 1. Header state */
-  var header = document.querySelector(".site-header");
-  if (header) {
-    var onScroll = function () {
-      header.classList.toggle("scrolled", window.scrollY > 8);
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-  }
-
-  /* 2. Mobile navigation */
   var toggle = document.getElementById("navToggle");
   var nav = document.getElementById("primaryNav");
   if (toggle && nav) {
@@ -33,24 +21,6 @@
     });
   }
 
-  /* 3. Reveal on scroll */
-  var revealEls = document.querySelectorAll(".reveal");
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduceMotion || !("IntersectionObserver" in window)) {
-    revealEls.forEach(function (el) { el.classList.add("in"); });
-  } else {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    revealEls.forEach(function (el) { observer.observe(el); });
-  }
-
-  /* 4. Enquiry form (mailto) */
   var form = document.getElementById("enquiryForm");
   if (form) {
     form.addEventListener("submit", function (event) {
@@ -74,15 +44,13 @@
         "",
         message
       ].filter(Boolean);
-      var href = "mailto:Harrisonnwaonicha@outlook.com"
+      window.location.href = "mailto:Harrisonnwaonicha@outlook.com"
         + "?subject=" + encodeURIComponent(subject)
         + "&body=" + encodeURIComponent(lines.join("\n"));
       status.textContent = "Opening your email app with the enquiry ready to send…";
-      window.location.href = href;
     });
   }
 
-  /* Footer year */
   var year = document.getElementById("year");
   if (year) { year.textContent = new Date().getFullYear(); }
 })();
