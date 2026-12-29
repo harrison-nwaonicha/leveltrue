@@ -31,6 +31,20 @@
 
   var enquiry = document.querySelector("[data-enquiry-form]");
   if (enquiry) {
+    var enquiryParams = new URLSearchParams(window.location.search);
+    var websitePrefill = enquiryParams.get("website");
+    var servicePrefill = enquiryParams.get("service");
+    var messagePrefill = enquiryParams.get("message");
+    if (websitePrefill && enquiry.elements["website"]) enquiry.elements["website"].value = websitePrefill;
+    if (servicePrefill && enquiry.elements["service"]) {
+      var serviceField = enquiry.elements["service"];
+      var matchedOption = Array.prototype.find.call(serviceField.options, function (option) {
+        return option.value === servicePrefill || option.text === servicePrefill;
+      });
+      if (matchedOption) serviceField.value = matchedOption.value;
+    }
+    if (messagePrefill && enquiry.elements["message"]) enquiry.elements["message"].value = messagePrefill;
+
     enquiry.addEventListener("submit", async function (event) {
       event.preventDefault();
       var button = enquiry.querySelector('button[type="submit"]');

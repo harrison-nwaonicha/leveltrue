@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Book the £99 QA Check — Leveltrue</title>
-<meta name="description" content="Book the Leveltrue 42-Point Website Quality Check for £99. Confirm your website and the customer journeys to assess, then continue to secure Stripe Checkout.">
+<title>Enquire about the £99 Website Quality Check — Leveltrue</title>
+<meta name="description" content="Ask Leveltrue about the £99 Website Quality Check. Online checkout is temporarily paused while payment testing is completed.">
 <meta name="theme-color" content="#F7F6F2">
-<meta property="og:title" content="Book the £99 QA Check — Leveltrue">
-<meta property="og:description" content="Book the Leveltrue 42-Point Website Quality Check for £99. Confirm your website and the customer journeys to assess, then continue to secure Stripe Checkout.">
+<meta property="og:title" content="Enquire about the £99 Website Quality Check — Leveltrue">
+<meta property="og:description" content="Ask Leveltrue about the £99 Website Quality Check. Online checkout is temporarily paused while payment testing is completed.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://leveltrue.co.uk/book.html">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/premium.css">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/premium.css"><link rel="stylesheet" href="css/editorial.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -24,7 +24,7 @@
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav class="main-nav" id="primaryNav" aria-label="Primary navigation">
       <ul><li><a href="index.html">Home</a></li><li><a href="services.html" aria-current="page">Services</a></li><li><a href="quick-check.html">Free self-check</a></li><li><a href="sample-report.html">Sample report</a></li><li><a href="track-order.html">Track order</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
-      <a class="btn" href="book.html">Book the £99 check</a>
+      <a class="btn" href="contact.html?service=%C2%A399%20Website%20Quality%20Check">Enquire about the £99 check</a>
     </nav>
   </div>
 </header>
@@ -34,7 +34,7 @@
     <div class="container">
       <p class="kicker">Book the QA Check</p>
       <h1>Start with the website your customers use.</h1>
-      <p class="lead">Tell us where to look and which customer journeys matter most. The 42-point Website Quality Check is £99 fixed. Payment is taken through Stripe Checkout once the payment account has been connected.</p>
+      <p class="lead">The Website Quality Check is priced at £99, one-off. Online checkout is currently paused while payment tests are completed and approved. You can still send an enquiry to discuss suitability and scope; no payment will be requested through this page.</p>
     </div>
   </section>
   <section class="section">
@@ -42,23 +42,24 @@
       <div>
         <h2>What is included</h2>
         <ul class="tick-list">
-          <li>Hand-completed assessment of 42 agreed website checks.</li>
+          <li>Hand-completed assessment of 42-point customer-facing framework, supported by a detailed working checklist.</li>
           <li>Public website and public enquiry journeys only.</li>
           <li>Findings grouped by critical, important and minor priority.</li>
           <li>Evidence and screenshots where relevant.</li>
           <li>A plain-English report and a fix-first top three.</li>
-          <li>Optional 15-minute walkthrough and one follow-up message a week later.</li>
+          
         </ul>
         <div class="notice" style="margin-top:24px"><p><strong>Scope matters.</strong> This is a website quality and usability check, not a penetration test, security certification, SEO audit or access to internal systems. We do not need your passwords.</p></div>
         <div class="contact-block" style="margin-top:24px">
           <h3>Price and timing</h3>
-          <p><strong>£99 fixed, one-off.</strong> The report is delivered within three working days of booking, after scope and access requirements are agreed. Checks are currently carried out Thursday to Saturday.</p>
+          <p><strong>£99 fixed, one-off.</strong> The report is targeted within three working days once scope is agreed and work is scheduled.</p>
         </div>
       </div>
       <div class="form-card">
         <h2>Booking details</h2>
         <p class="form-intro">These details let us identify the site and understand what should be included. Do not send passwords or confidential customer information.</p>
-        <form data-booking-form novalidate>
+        <div class="checkout-paused" role="status"><p class="eyebrow">Online checkout paused</p><h2>We are completing payment checks before accepting online orders.</h2><p>The £99 service is defined, but checkout is not yet open. We will not take payment until the payment process has been fully tested and approved.</p><p>To discuss your website and confirm whether the check is suitable, send an enquiry using the contact form.</p><a class="btn" href="contact.html?service=%C2%A399%20Website%20Quality%20Check">Enquire about the £99 check</a><p class="small-note">No payment is taken from this page. No passwords are required.</p></div><!-- Booking form intentionally withheld while checkout is disabled. -->
+          <form data-booking-form novalidate hidden>
           <div class="form-honeypot" aria-hidden="true"><label for="b-company-fax">Leave this field empty</label><input id="b-company-fax" name="company_fax" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="form-grid">
             <div class="field">
@@ -98,8 +99,8 @@
               <label><input type="checkbox" name="accepted_terms" required style="width:auto;min-height:0;margin-right:8px"> I have read the <a href="terms.html">service terms</a> and <a href="privacy.html">privacy notice</a>, and agree to the stated assessment scope. *</label>
             </div>
           </div>
-          <button class="btn" type="submit" style="width:100%">Continue to secure payment — £99</button>
-          <p id="bookingStatus" class="form-status" aria-live="polite">Payment is processed on Stripe's hosted checkout page. This page does not collect card details. Online checkout will remain unavailable until Leveltrue connects and tests its Stripe account.</p>
+          <button class="btn" type="submit" style="width:100%">Online checkout temporarily unavailable</button>
+          <p id="bookingStatus" class="form-status" aria-live="polite">Online checkout is paused. Please use the contact form to discuss the scope; no payment is taken here.</p>
         </form>
       </div>
     </div>
@@ -122,12 +123,12 @@
       <nav aria-label="Services">
         <h4>What we do</h4><ul>
           <li><a href="services.html#offer">42-Point Website QA Check</a></li><li><a href="services.html#qa">Manual QA testing</a></li>
-          <li><a href="services.html#support">Small-business IT support</a></li><li><a href="services.html#automation">Workflow automation</a></li>
+          <li><a href="services.html#support">Small-business IT support</a></li><li><a href="services.html#automation">Workflow automation</a></li><li><a href="services.html#digital-cards">Digital business cards</a></li>
         </ul>
       </nav>
       <div>
         <h4>Get in touch</h4><ul>
-          <li>United Kingdom</li>
+          <li>Serving businesses across the United Kingdom</li>
           <li><a href="mailto:orders@leveltrue.co.uk">orders@leveltrue.co.uk</a></li>
           <li><a href="privacy.html">Privacy notice</a></li><li><a href="terms.html">Service terms</a></li>
         </ul>
