@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/premium.css">
 </head>
 <body>
 
@@ -22,21 +22,11 @@
 
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="index.html" aria-label="Leveltrue — home">
-      <img src="assets/logo.svg" alt="" width="32" height="32">
-      <span>Leveltrue</span>
-    </a>
-    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav class="main-nav" id="primaryNav" aria-label="Primary">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-      </ul>
-      <a class="btn" href="contact.html">Discuss a project</a>
+    <a class="brand" href="index.html" aria-label="Leveltrue home"><img src="assets/logo.svg" alt="" width="32" height="32"><span>Leveltrue</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="main-nav" id="primaryNav" aria-label="Primary navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="quick-check.html">Free self-check</a></li><li><a href="sample-report.html">Sample report</a></li><li><a href="track-order.html">Track order</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+      <a class="btn" href="book.html">Book the £99 check</a>
     </nav>
   </div>
 </header>
@@ -67,14 +57,15 @@
         </div>
         <div class="contact-block">
           <h3>What happens next</h3>
-          <p>We reply with the fixed price and the next available slot. If you go ahead, the scope is confirmed in writing, payment is by bank transfer, and testing begins on the agreed day. No contract for the £99 check, and no obligation beyond it.</p>
+          <p>We reply with the fixed price and the next available slot. If you go ahead, the scope is confirmed in writing, payment is arranged before work starts, and testing begins on the agreed day. No contract for the £99 check, and no obligation beyond it.</p>
         </div>
       </div>
 
       <div class="form-card">
         <h2 style="font-size:1.5rem">Enquiry form</h2>
-        <p style="color:#454A45">Complete the form and it will open in your email app, addressed to us and ready to send. Nothing is stored on this website.</p>
-        <form id="enquiryForm" novalidate>
+        <p style="color:#454A45">Send your enquiry directly to Leveltrue. Your details are used to respond to this request and are handled under our privacy notice.</p>
+        <form id="enquiryForm" novalidate data-enquiry-form>
+          <div class="form-honeypot" aria-hidden="true"><label for="f-company-fax">Leave this field empty</label><input id="f-company-fax" name="company_fax" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="field">
             <label for="f-name">Your name *</label>
             <input type="text" id="f-name" name="name" autocomplete="name" required>
@@ -103,7 +94,7 @@
           </div>
           <button type="submit" class="btn" style="width:100%">Send enquiry</button>
           <p class="form-note" id="formStatus" aria-live="polite"></p>
-          <p class="form-note">Prefer to write your own email? Reach us any time at <a href="mailto:Harrisonnwaonicha@outlook.com">Harrisonnwaonicha@outlook.com</a>.</p>
+          <p class="form-note">By sending this form, you agree that Leveltrue may use these details to respond to your enquiry. Read our <a href="privacy.html">privacy notice</a>.</p><p class="form-note">Prefer to write your own email? Reach us any time at <a href="mailto:Harrisonnwaonicha@outlook.com">Harrisonnwaonicha@outlook.com</a>.</p>
         </form>
       </div>
     </div>
@@ -114,50 +105,36 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="index.html" aria-label="Leveltrue — home">
-          <img src="assets/logo.svg" alt="" width="32" height="32">
-          <span>Leveltrue</span>
-        </a>
-        <p>Quality assurance testing and technology services for UK businesses. Websites checked by hand, reported in plain English.</p>
-        <div class="socials">
-          <a href="https://www.linkedin.com/in/harrison-nwaonicha" target="_blank" rel="noopener" aria-label="Leveltrue on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.16h4.52V23H.24V8.16zM8.34 8.16h4.33v2.03h.06c.6-1.14 2.08-2.34 4.28-2.34 4.58 0 5.42 3.01 5.42 6.92V23h-4.52v-7.1c0-1.7-.03-3.88-2.37-3.88-2.37 0-2.73 1.85-2.73 3.76V23H8.34V8.16z"/></svg></a>
-          <a href="https://github.com/harrison-nwaonicha" target="_blank" rel="noopener" aria-label="Leveltrue on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.49 1.33 1.15.57 1.56v5.54c0 .32.22.7.83.58A12 12 0 0 0 12 .3z"/></svg></a>
-        </div>
+        <a class="brand" href="index.html" aria-label="Leveltrue home"><img src="assets/logo.svg" alt="" width="32" height="32"><span>Leveltrue</span></a>
+        <p>Independent website quality checks and practical technology support for small UK businesses. Clear scope, careful testing and plain-English findings.</p>
       </div>
-      <nav aria-label="Footer — pages">
-        <h4>Pages</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="contact.html">Contact</a></li>
+      <nav aria-label="Explore">
+        <h4>Explore</h4><ul>
+          <li><a href="services.html">Services</a></li><li><a href="quick-check.html">Free website self-check</a></li>
+          <li><a href="sample-report.html">Sample report</a></li><li><a href="track-order.html">Track an order</a></li>
+          <li><a href="about.html">About Leveltrue</a></li>
         </ul>
       </nav>
-      <nav aria-label="Footer — services">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="services.html#offer">42-Point QA Check</a></li>
-          <li><a href="services.html#qa">QA Testing</a></li>
-          <li><a href="services.html#support">IT Support</a></li>
-          <li><a href="services.html#automation">Automation</a></li>
+      <nav aria-label="Services">
+        <h4>What we do</h4><ul>
+          <li><a href="services.html#offer">42-Point Website QA Check</a></li><li><a href="services.html#qa">Manual QA testing</a></li>
+          <li><a href="services.html#support">Small-business IT support</a></li><li><a href="services.html#automation">Workflow automation</a></li>
         </ul>
       </nav>
       <div>
-        <h4>Contact</h4>
-        <ul>
-          <li>Doncaster, South Yorkshire</li>
-          <li>United Kingdom</li>
-          <li><a href="mailto:Harrisonnwaonicha@outlook.com">Harrisonnwaonicha@outlook.com</a></li>
+        <h4>Get in touch</h4><ul>
+          <li>Doncaster, South Yorkshire</li><li>United Kingdom</li>
+          <li><a href="mailto:orders@leveltrue.co.uk">orders@leveltrue.co.uk</a></li>
+          <li><a href="privacy.html">Privacy notice</a></li><li><a href="terms.html">Service terms</a></li>
         </ul>
       </div>
     </div>
-    <div class="footer-bar">
-      <span>© <span id="year">2026</span> Leveltrue. All rights reserved.</span>
-      <span>Leveltrue is a new business, established 2026.</span>
-    </div>
+    <div class="footer-bar"><span>© <span id="year">2026</span> Leveltrue. All rights reserved.</span><span>Careful work. Clear answers.</span></div>
   </div>
 </footer>
 
+<script src="js/config.js"></script>
 <script src="js/main.js"></script>
+<script src="js/customer.js"></script>
 </body>
 </html>

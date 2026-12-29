@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leveltrue.co.uk/sitemap.xml

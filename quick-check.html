@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Website Self-Check — Leveltrue</title>
+<meta name="description" content="A practical, free website self-check from Leveltrue. Review key customer journeys, mobile use, forms, accessibility basics and trust signals. No data is submitted.">
+<meta name="theme-color" content="#F7F6F2">
+<meta property="og:title" content="Free Website Self-Check — Leveltrue">
+<meta property="og:description" content="A practical starting checklist for your website. No sign-up and no data submitted.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://leveltrue.co.uk/quick-check.html">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Leveltrue home"><img src="assets/logo.svg" alt="" width="32" height="32"><span>Leveltrue</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="main-nav" id="primaryNav" aria-label="Primary navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="quick-check.html" aria-current="page">Free self-check</a></li><li><a href="sample-report.html">Sample report</a></li><li><a href="track-order.html">Track order</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <a class="btn" href="book.html">Book the £99 check</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <p class="kicker">Free tool · No sign-up</p>
+      <h1>A clearer view of your website.</h1>
+      <p class="lead">Use this short self-check to review the parts of your website customers rely on most. It takes around five minutes, depending on how thoroughly you test.</p>
+      <p class="selfcheck-disclaimer">This is a guided checklist based on your own observations. It does not scan your website, verify security, certify accessibility or replace independent testing.</p>
+    </div>
+  </section>
+
+  <section class="section selfcheck-section">
+    <div class="container selfcheck-layout">
+      <div class="selfcheck-main">
+        <div class="selfcheck-intro">
+          <p class="kicker">Your review</p>
+          <h2>Check the essentials</h2>
+          <p>Choose the answer that best reflects what you have personally tested. If you have not checked something recently, choose “Not sure”.</p>
+        </div>
+
+        <div class="selfcheck-progress" aria-live="polite">
+          <div class="progress-copy"><strong id="progressCount">0 of 10 answered</strong><span id="progressHint">Work through each question.</span></div>
+          <progress id="checkProgress" max="10" value="0" aria-label="Self-check completion">0</progress>
+        </div>
+
+        <form id="selfCheckForm">
+          <div class="field selfcheck-url-field">
+            <label for="websiteUrl">Website address <span class="muted">(optional)</span></label>
+            <input id="websiteUrl" name="websiteUrl" type="url" inputmode="url" placeholder="https://www.example.co.uk" autocomplete="url">
+            <small>Used only to create a link to Google's PageSpeed Insights. It is not sent to Leveltrue.</small>
+            <div class="inline-actions selfcheck-tools">
+              <button class="btn btn-outline" type="button" id="pageSpeedButton">Open Google PageSpeed test</button>
+              <span id="pageSpeedStatus" class="form-status" role="status"></span>
+            </div>
+          </div>
+
+          <fieldset class="check-item" data-check="journey">
+            <legend><span class="check-number">01</span><span>Can a visitor complete the main task?</span></legend>
+            <p>Try the most important journey from start to finish — for example, finding a service and sending an enquiry, booking or placing an order.</p>
+            <div class="choice-set"><label><input type="radio" name="journey" value="yes"><span>Yes</span></label><label><input type="radio" name="journey" value="no"><span>No</span></label><label><input type="radio" name="journey" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="mobile">
+            <legend><span class="check-number">02</span><span>Does the site work comfortably on a phone?</span></legend>
+            <p>Open it on a real phone. Check that text is readable, buttons are usable and nothing important is cut off or overlapping.</p>
+            <div class="choice-set"><label><input type="radio" name="mobile" value="yes"><span>Yes</span></label><label><input type="radio" name="mobile" value="no"><span>No</span></label><label><input type="radio" name="mobile" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="forms">
+            <legend><span class="check-number">03</span><span>Do your forms work from submission to confirmation?</span></legend>
+            <p>Submit a safe test enquiry. Check required fields, helpful error messages and a clear confirmation. Avoid sending test orders or real payments.</p>
+            <div class="choice-set"><label><input type="radio" name="forms" value="yes"><span>Yes</span></label><label><input type="radio" name="forms" value="no"><span>No</span></label><label><input type="radio" name="forms" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="links">
+            <legend><span class="check-number">04</span><span>Do important links and buttons go to the right place?</span></legend>
+            <p>Check the main navigation, service links, booking buttons, social links and any prominent calls to action.</p>
+            <div class="choice-set"><label><input type="radio" name="links" value="yes"><span>Yes</span></label><label><input type="radio" name="links" value="no"><span>No</span></label><label><input type="radio" name="links" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="contact">
+            <legend><span class="check-number">05</span><span>Are phone, email and contact details correct?</span></legend>
+            <p>Tap phone and email links on a phone. Confirm the details are current and that the contact route reaches the right person.</p>
+            <div class="choice-set"><label><input type="radio" name="contact" value="yes"><span>Yes</span></label><label><input type="radio" name="contact" value="no"><span>No</span></label><label><input type="radio" name="contact" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="keyboard">
+            <legend><span class="check-number">06</span><span>Can you use the main controls with a keyboard?</span></legend>
+            <p>Press Tab through links and controls. Check that focus is visible, the order makes sense and menus or forms can be operated without a mouse.</p>
+            <div class="choice-set"><label><input type="radio" name="keyboard" value="yes"><span>Yes</span></label><label><input type="radio" name="keyboard" value="no"><span>No</span></label><label><input type="radio" name="keyboard" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="content">
+            <legend><span class="check-number">07</span><span>Is the key information accurate and easy to understand?</span></legend>
+            <p>Check prices, opening hours, service descriptions, contact details, spelling and any promises made on the site.</p>
+            <div class="choice-set"><label><input type="radio" name="content" value="yes"><span>Yes</span></label><label><input type="radio" name="content" value="no"><span>No</span></label><label><input type="radio" name="content" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="trust">
+            <legend><span class="check-number">08</span><span>Can visitors find the information they need to trust you?</span></legend>
+            <p>Look for clear business identity, contact routes, relevant policies, delivery or booking information and transparent terms.</p>
+            <div class="choice-set"><label><input type="radio" name="trust" value="yes"><span>Yes</span></label><label><input type="radio" name="trust" value="no"><span>No</span></label><label><input type="radio" name="trust" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="images">
+            <legend><span class="check-number">09</span><span>Do important images and page elements load correctly?</span></legend>
+            <p>Check key pages on desktop and mobile for missing images, broken embeds, layout shifts or elements that cover other content.</p>
+            <div class="choice-set"><label><input type="radio" name="images" value="yes"><span>Yes</span></label><label><input type="radio" name="images" value="no"><span>No</span></label><label><input type="radio" name="images" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <fieldset class="check-item" data-check="speed">
+            <legend><span class="check-number">10</span><span>Have you checked performance on mobile and desktop?</span></legend>
+            <p>Use the PageSpeed Insights link above to run a current test. Review the findings rather than relying on a single score.</p>
+            <div class="choice-set"><label><input type="radio" name="speed" value="yes"><span>Yes</span></label><label><input type="radio" name="speed" value="no"><span>No</span></label><label><input type="radio" name="speed" value="unsure"><span>Not sure</span></label></div>
+          </fieldset>
+
+          <div class="selfcheck-actions">
+            <button class="btn" type="submit">Build my self-check summary</button>
+            <button class="btn btn-outline" type="reset">Clear answers</button>
+          </div>
+          <p class="form-status" id="selfCheckStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <aside class="selfcheck-aside">
+        <p class="kicker">What this gives you</p>
+        <h2>A useful next step, not a mystery score.</h2>
+        <p>Your summary separates what you have checked, what needs attention and what still needs testing. It does not award a pass mark or claim your website is compliant.</p>
+        <div class="notice"><p><strong>Independent performance check</strong><br>Google PageSpeed Insights can measure a page on mobile and desktop and provide Lighthouse diagnostics. Results can vary, so review the detail as well as the scores.</p></div>
+        <p><a href="https://www.w3.org/WAI/WCAG22/quickref/" target="_blank" rel="noopener">W3C WCAG 2.2 quick reference ↗</a></p>
+        <p><a href="https://pagespeed.web.dev/" target="_blank" rel="noopener">Google PageSpeed Insights ↗</a></p>
+        <p class="muted small-note">Your answers stay in this browser. The checklist does not submit or store your responses.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="selfCheckResults" hidden>
+    <div class="container">
+      <div class="section-head"><p class="kicker">Your summary</p><h2>What to look at next</h2><p class="lead" id="resultIntro"></p></div>
+      <div class="result-counts" aria-label="Self-check counts">
+        <div><strong id="countYes">0</strong><span>Marked working</span></div>
+        <div><strong id="countNo">0</strong><span>Needs attention</span></div>
+        <div><strong id="countUnsure">0</strong><span>Not yet checked</span></div>
+      </div>
+      <div class="result-list-wrap"><h3>Items to review</h3><ol class="result-list" id="resultList"></ol></div>
+      <div class="inline-actions result-actions">
+        <button class="btn" type="button" id="printSummary">Print or save summary</button>
+        <a class="btn btn-outline" href="book.html">Explore the £99 42-Point QA Check</a>
+      </div>
+      <p class="muted small-note">This summary reflects only the answers you selected. It is not an independent test, a security assessment or an accessibility certification.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container cta-panel">
+      <p class="kicker">Want an independent check?</p>
+      <h2>Have the important journeys tested properly.</h2>
+      <p>The Leveltrue 42-Point QA Check is a manual review of your public website and agreed customer journeys, with findings prioritised in plain English.</p>
+      <div class="inline-actions"><a class="btn btn-light" href="book.html">Book the £99 check</a><a class="btn btn-outline-light" href="sample-report.html">Read the sample report</a></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Leveltrue home"><img src="assets/logo.svg" alt="" width="32" height="32"><span>Leveltrue</span></a>
+        <p>Independent website quality checks and practical technology support for small UK businesses. Clear scope, careful testing and plain-English findings.</p>
+      </div>
+      <nav aria-label="Explore">
+        <h4>Explore</h4><ul>
+          <li><a href="services.html">Services</a></li><li><a href="quick-check.html">Free website self-check</a></li>
+          <li><a href="sample-report.html">Sample report</a></li><li><a href="track-order.html">Track an order</a></li>
+          <li><a href="about.html">About Leveltrue</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Services">
+        <h4>What we do</h4><ul>
+          <li><a href="services.html#offer">42-Point Website QA Check</a></li><li><a href="services.html#qa">Manual QA testing</a></li>
+          <li><a href="services.html#support">Small-business IT support</a></li><li><a href="services.html#automation">Workflow automation</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4>Get in touch</h4><ul>
+          <li>Doncaster, South Yorkshire</li><li>United Kingdom</li>
+          <li><a href="mailto:orders@leveltrue.co.uk">orders@leveltrue.co.uk</a></li>
+          <li><a href="privacy.html">Privacy notice</a></li><li><a href="terms.html">Service terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar"><span>© <span id="year">2026</span> Leveltrue. All rights reserved.</span><span>Careful work. Clear answers.</span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/quick-check.js"></script>
+</body>
+</html>
