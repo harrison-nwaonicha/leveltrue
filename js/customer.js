@@ -14,7 +14,7 @@
     return cfg.SUPABASE_URL.replace(/\/$/, "") + "/functions/v1/" + name;
   }
   async function invoke(name, payload) {
-    if (!configured) throw new Error("The secure form service has not been connected yet. Please email Harrisonnwaonicha@outlook.com while setup is completed.");
+    if (!configured) throw new Error("The secure form service has not been connected yet. Please email orders@leveltrue.co.uk while setup is completed.");
     var response = await fetch(functionUrl(name), {
       method: "POST",
       headers: {
@@ -55,7 +55,7 @@
         var result = await invoke("submit-enquiry", payload);
         setStatus(status, result.notification_sent
           ? "Thank you. Your enquiry has been received. We will reply using the email address you provided."
-          : "Your enquiry has been recorded, but the email notification could not be sent. Please also email Harrisonnwaonicha@outlook.com.", "success");
+          : "Your enquiry has been recorded, but the email notification could not be sent. Please also email orders@leveltrue.co.uk.", "success");
         enquiry.reset();
       } catch (error) {
         setStatus(status, error.message, "error");
